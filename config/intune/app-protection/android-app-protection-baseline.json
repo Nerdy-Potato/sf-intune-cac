@@ -86,6 +86,6 @@
     "fingerprintBlocked": false,
     "screenCaptureBlocked": false,
     "disableAppEncryptionIfDeviceEncryptionIsEnabled": false,
-    "encryptAppData": true
+    "encryptAppData": false
   }
 }
