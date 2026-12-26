@@ -91,7 +91,7 @@
     "printBlocked": false,
     "fingerprintBlocked": false,
     "faceIdBlocked": false,
-    "appDataEncryptionType": "whenDeviceLocked",
+    "appDataEncryptionType": "useDeviceSettings",
     "filterOpenInToOnlyManagedApps": false
   }
 }

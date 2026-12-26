@@ -54,6 +54,11 @@ an empty replacement. Both Android and iOS app protection baselines now include 
 not `CaC-Productivity-All`. Do not remove John from productivity metadata to work around policy
 targeting, and do not use the break-glass group for this exception.
 
+The Android app-protection baseline does not require app-layer encryption, and the iOS baseline
+uses device encryption settings. This applies to everyone targeted by these baselines, not just
+one user; device encryption is separate. Previously protected files may need to be downloaded
+again after the updated policy reaches an app.
+
 Repository assignments are only one part of the boundary. Complete these tenant checks before
 claiming the account has no MDM/MAM:
 

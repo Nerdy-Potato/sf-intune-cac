@@ -84,6 +84,13 @@ Describe 'Repository configuration' {
             Should -Contain 'john@spaid.family'
     }
 
+    It 'does not require app-protection encryption in either mobile baseline' {
+        $android = $script:Config.Policies | Where-Object name -EQ 'android-app-protection-baseline'
+        $ios = $script:Config.Policies | Where-Object name -EQ 'ios-app-protection-baseline'
+        $android.payload.encryptAppData | Should -BeFalse
+        $ios.payload.appDataEncryptionType | Should -Be 'useDeviceSettings'
+    }
+
     It 'defines the assigned Autopilot device preparation group with no static members' {
         $group = $script:Config.Groups | Where-Object id -EQ 'sg-autopilot-device-preparation-child'
         $group.members | Should -BeNullOrEmpty
